@@ -6,7 +6,7 @@
     - If it benefits the commercial aspect then it should be considered as such.
 - No:
     - Human rights, non-profit organization.
-    - Free open source application backed by individual.
+    - Free open source application backed by an individual.
     - For educational purposes solely.
-    - Academic work (free tuition only)
+    - Academic work (Tuition-Free Universities only)
     
