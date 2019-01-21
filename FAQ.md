@@ -1,9 +1,10 @@
-1. Do I need to buy commercial license?
+1. Do I need to buy a commercial license?
 
 - Yes:
     - Yes if a company made a free app.
     - Amazon app is free, is it a commercial app? Yes.
     - If it benefits the commercial aspect then it should be considered as such.
+    - Academic work for a business (eg. business grant)
 - No:
     - Human rights, non-profit organization.
     - Free open source application backed by an individual.
